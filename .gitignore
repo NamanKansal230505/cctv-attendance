@@ -1,0 +1,32 @@
+# Virtual environment (has absolute paths baked in — must be regenerated per machine)
+.venv/
+venv/
+env/
+
+# Python build artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Runtime data (user's enrolled faces, SQLite DB, snapshots)
+backend/data/
+
+# Databases
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Logs (testing / install artifacts)
+*.log
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+.claude/
+
+# Models are cached in ~/.insightface, never inside the project

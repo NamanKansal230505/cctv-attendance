@@ -1,0 +1,85 @@
+/* Sentinel UI — subtle polish on top of Tailwind */
+
+html, body { height: 100%; }
+body {
+  background:
+    radial-gradient(1200px 600px at 80% -10%, rgba(79,124,255,0.10), transparent 60%),
+    radial-gradient(900px 500px at -10% 110%, rgba(168,85,247,0.08), transparent 60%),
+    #06070b;
+}
+
+.glass-card {
+  background: rgba(16, 19, 28, 0.65);
+  backdrop-filter: blur(20px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 16px;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 24px 60px -30px rgba(0, 0, 0, 0.6);
+}
+
+.input {
+  width: 100%;
+  padding: 0.625rem 0.875rem;
+  font-size: 0.875rem;
+  color: #e2e8f0;
+  background: rgba(10, 12, 18, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 0.625rem;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.input:focus {
+  outline: none;
+  border-color: rgba(79, 124, 255, 0.5);
+  box-shadow: 0 0 0 3px rgba(79, 124, 255, 0.15);
+}
+.input-sm {
+  padding: 0.4rem 0.6rem;
+  font-size: 0.8rem;
+  background: rgba(10, 12, 18, 0.6);
+  color: #e2e8f0;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 0.5rem;
+}
+
+.btn-primary {
+  padding: 0.55rem 1rem;
+  border-radius: 0.625rem;
+  background: linear-gradient(135deg, #3960ec, #4f7cff);
+  color: white;
+  font-weight: 500;
+  font-size: 0.875rem;
+  transition: transform 0.08s ease, box-shadow 0.15s ease, filter 0.15s ease;
+  box-shadow: 0 8px 24px -8px rgba(79, 124, 255, 0.55);
+}
+.btn-primary:hover { filter: brightness(1.08); }
+.btn-primary:active { transform: translateY(1px); }
+
+.btn-accent {
+  padding: 0.55rem 1rem;
+  border-radius: 0.625rem;
+  background: linear-gradient(135deg, #10b981, #06b6d4);
+  color: white;
+  font-weight: 500;
+  font-size: 0.875rem;
+  box-shadow: 0 8px 24px -8px rgba(16, 185, 129, 0.55);
+  transition: filter 0.15s;
+}
+.btn-accent:hover { filter: brightness(1.08); }
+
+.btn-ghost {
+  padding: 0.45rem 0.8rem;
+  border-radius: 0.5rem;
+  background: rgba(255,255,255,0.04);
+  color: #cbd5e1;
+  border: 1px solid rgba(255,255,255,0.06);
+  transition: background 0.15s;
+}
+.btn-ghost:hover { background: rgba(255,255,255,0.08); }
+
+/* nice scrollbar */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.08); border-radius: 8px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.16); }
+
+/* video mirror for selfie — canvas stays un-mirrored; we mirror box coords in JS so labels read correctly */
+video { transform: scaleX(-1); }
